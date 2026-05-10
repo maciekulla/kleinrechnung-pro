@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KleinRechnung Pro - Datenschutzerklärung</title>
+  <meta name="description" content="Datenschutzerklärung für KleinRechnung Pro, eine lokale Windows-App zur Rechnungserstellung.">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #101828;
+      --muted: #667085;
+      --line: #d9e2ef;
+      --navy: #0b1e3a;
+      --blue: #0f4c81;
+      --orange: #f97316;
+      --paper: #ffffff;
+      --bg: #f4f6fa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.62;
+    }
+    header {
+      background: linear-gradient(135deg, #071a33, #123c69);
+      color: white;
+      padding: 56px 22px;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 7px 12px;
+      border: 1px solid rgba(255,255,255,.24);
+      border-radius: 999px;
+      background: rgba(255,255,255,.08);
+      color: #d7e6f7;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.08;
+    }
+    header p {
+      max-width: 780px;
+      margin: 14px 0 0;
+      color: #d7e6f7;
+      font-size: 17px;
+    }
+    main {
+      max-width: 980px;
+      margin: -26px auto 48px;
+      padding: 0 22px;
+    }
+    article {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: clamp(22px, 4vw, 38px);
+      box-shadow: 0 18px 40px rgba(16, 24, 40, .08);
+    }
+    h2 {
+      margin: 30px 0 10px;
+      color: var(--navy);
+      font-size: 22px;
+    }
+    h2:first-child { margin-top: 0; }
+    p { margin: 0 0 12px; }
+    ul { margin: 8px 0 16px 22px; padding: 0; }
+    li { margin: 6px 0; }
+    a { color: var(--blue); font-weight: 700; }
+    .notice {
+      border-left: 4px solid var(--orange);
+      background: #fff7ed;
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin: 18px 0;
+    }
+    .meta {
+      display: grid;
+      gap: 10px;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      margin: 20px 0;
+    }
+    .meta div {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 13px 14px;
+      background: #f8fafd;
+    }
+    .meta strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--navy);
+    }
+    footer {
+      max-width: 980px;
+      margin: 0 auto 36px;
+      padding: 0 22px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="badge">KleinRechnung Pro</span>
+      <h1>Datenschutzerklärung</h1>
+      <p>Diese Datenschutzerklärung beschreibt, welche Daten KleinRechnung Pro lokal verarbeitet und wie Nutzer ihre Daten kontrollieren können.</p>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <div class="meta">
+        <div><strong>App</strong>KleinRechnung Pro</div>
+        <div><strong>Version</strong>1.1.0</div>
+        <div><strong>Stand</strong>10.05.2026</div>
+      </div>
+
+      <div class="notice">
+        KleinRechnung Pro arbeitet lokal auf dem Windows-Gerät. Die App sendet keine Rechnungs-, Kunden- oder Belegdaten automatisch an Server des App-Anbieters.
+      </div>
+
+      <h2>1. Verantwortlicher</h2>
+      <p>
+        Verantwortlich für diese App ist der Anbieter des Microsoft-Store-Eintrags von KleinRechnung Pro.
+        Support- und Kontaktdaten werden im Microsoft Store beim App-Eintrag bereitgestellt.
+      </p>
+
+      <h2>2. Welche Daten verarbeitet die App?</h2>
+      <p>KleinRechnung Pro kann folgende Daten lokal auf dem Gerät speichern:</p>
+      <ul>
+        <li>Firmendaten wie Name, Adresse, E-Mail, Telefon, IBAN und Steuernummer</li>
+        <li>Kundendaten wie Name, Adresse, E-Mail und Telefon</li>
+        <li>Rechnungsdaten wie Rechnungsnummer, Datum, Leistungsbeschreibung, Betrag und PDF-Pfad</li>
+        <li>hochgeladene Belege oder Dateien</li>
+        <li>lokale App-Einstellungen, PIN-Hash und Lizenzstatus</li>
+      </ul>
+
+      <h2>3. Wo werden Daten gespeichert?</h2>
+      <p>Die Daten werden standardmäßig lokal im Benutzerprofil gespeichert:</p>
+      <p><code>C:\Users\&lt;Name&gt;\KleinRechnungPro</code></p>
+      <p>Dort können Datenbank, PDFs, Uploads und lokale Einstellungen liegen.</p>
+
+      <h2>4. Werden Daten an Server übertragen?</h2>
+      <p>
+        Nein. Die App arbeitet lokal und überträgt keine Rechnungs-, Kunden- oder Belegdaten automatisch an externe Server des App-Anbieters.
+      </p>
+
+      <h2>5. Handy-Upload per QR-Code</h2>
+      <p>
+        Die App kann im lokalen Netzwerk einen temporären Upload-Server starten, damit ein Smartphone Belege an den Windows-PC senden kann.
+        Dieser Server läuft nur lokal im gleichen Netzwerk und wird beim Schließen des Upload-Dialogs beendet.
+      </p>
+
+      <h2>6. KI-Assistent</h2>
+      <p>
+        Der KI-Assistent in KleinRechnung Pro ist regelbasiert und lokal. Es findet kein automatischer Upload von Rechnungs- oder Kundendaten an externe KI-Dienste statt.
+      </p>
+
+      <h2>7. Rechtsgrundlage und Zweck</h2>
+      <p>
+        Die Datenverarbeitung erfolgt, damit Nutzer Rechnungen erstellen, Kunden verwalten, Belege speichern und lokale Textvorschläge nutzen können.
+      </p>
+
+      <h2>8. Rechte der Nutzer</h2>
+      <p>
+        Nutzer können ihre lokalen Daten im App-Datenordner einsehen, sichern oder löschen. Für Fragen zum Datenschutz kann der Supportkontakt des Store-Eintrags genutzt werden.
+      </p>
+
+      <h2>9. Datensicherheit</h2>
+      <p>
+        Die Daten liegen lokal auf dem Gerät des Nutzers. Nutzer sind für Geräteschutz, Windows-Konto, Backups und sicheren Umgang mit Rechnungs- und Kundendaten verantwortlich.
+      </p>
+
+      <h2>10. Änderungen</h2>
+      <p>
+        Diese Datenschutzerklärung kann aktualisiert werden, wenn sich Funktionen oder rechtliche Anforderungen ändern.
+      </p>
+
+      <h2>11. Hinweis</h2>
+      <p>
+        KleinRechnung Pro ersetzt keine Steuer- oder Rechtsberatung. Nutzer sind selbst dafür verantwortlich, Rechnungen und Pflichtangaben zu prüfen.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2026 KleinRechnung Pro. Diese Seite gehört zur App-Information für den Microsoft Store.</p>
+  </footer>
+</body>
+</html>
